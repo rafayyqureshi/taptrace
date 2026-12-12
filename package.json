@@ -1,0 +1,12 @@
+{
+  "name": "taptrace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tap a rhythm from memory. Find its closest matches inside a recording, even when the tempo changes.",
+  "scripts": {
+    "test": "node --test tests/engine.test.cjs tests/experiment.test.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

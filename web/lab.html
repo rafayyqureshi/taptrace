@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#090f1c" />
+    <title>EchoAtlas · Sound lab</title>
+    <link rel="icon" href="mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="mast">
+      <div class="wrap nav">
+        <a href="#lab" class="brand"
+          ><img src="mark.svg" width="36" height="36" alt="" />EchoAtlas</a
+        >
+        <nav aria-label="Workspace">
+          <a href="#lab">Sound lab</a><a href="#library">Library</a
+          ><a href="#evaluation">Evaluation</a>
+        </nav>
+        <div class="tools">
+          <button class="quiet" id="help" aria-label="How it works">
+            <i data-icon="circle-help"></i><span>How it works</span>
+          </button>
+          <button id="upload" class="lime">
+            <i data-icon="upload"></i>Import audio
+          </button>
+          <input
+            type="file"
+            id="file"
+            accept="audio/*,.wav,.mp3,.m4a,.flac,.ogg"
+            hidden
+          />
+        </div>
+      </div>
+    </header>
+    <main id="main" class="wrap" tabindex="-1"></main>
+    <footer class="wrap">
+      <div><i data-icon="microchip"></i> Runs locally in your browser</div>
+      <span>80 synthesized references · 5 sound families</span>
+    </footer>
+    <dialog id="modal" aria-labelledby="dialog-title"></dialog>
+    <div id="notice" role="status" aria-live="polite" hidden></div>
+    <div id="drop" hidden>Drop an audio file to analyze</div>
+    <noscript>Enable JavaScript to run the sound lab.</noscript>
+    <script src="icons.js"></script>
+    <script src="sound.js"></script>
+    <script src="model.js"></script>
+    <script src="app.js"></script>
+  <div style="text-align:center;padding:24px;font:14px sans-serif"><a href="./" style="color:inherit">← Back to TapTrace</a></div></body>
+</html>

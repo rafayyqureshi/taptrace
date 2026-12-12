@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>TapTrace · Rafay Qureshi</title>
+    <meta
+      name="description"
+      content="Tap a rhythm from memory. Find its closest matches inside a recording, even when the tempo changes."
+    />
+    <link rel="stylesheet" href="desk.css" />
+  </head>
+  <body style="--hi: #ffaabb">
+    <header>
+      <a class="brand" href="./"><i></i>TapTrace</a>
+      <nav>
+        <a class="repo" href="https://github.com/rafayyqureshi/taptrace"
+          >GitHub ↗︎</a
+        ><a href="lab.html">Sound classifier ↗︎</a>
+      </nav>
+    </header>
+    <main>
+      <div class="top">
+        <div>
+          <div class="k">N° 08 &nbsp; / &nbsp; Rhythm retrieval</div>
+          <h1>Search audio by tapping.</h1>
+        </div>
+        <p>
+          Tap a rhythm from memory. Find its closest matches inside a recording,
+          even when the tempo changes.
+        </p>
+      </div>
+      <div class="desk">
+        <section class="scene">
+          <div class="meta">
+            <span id="title"></span
+            ><output aria-live="polite" id="status"></output>
+          </div>
+          <div class="display">
+            <canvas
+              id="stage"
+              width="960"
+              height="500"
+              aria-label="Rhythm retrieval visualization"
+            ></canvas>
+            <div id="extra"></div>
+          </div>
+          <div class="tools" id="tools"></div>
+        </section>
+        <aside class="ctrl" id="ctrl"></aside>
+      </div>
+      <details>
+        <summary>How it works &amp; limitations</summary>
+        <p>
+          Energy changes locate candidate onsets. Log interval ratios compare
+          rhythm independently of speed. Ranking covers consecutive detected
+          hits, so extra beats and sustained sounds can confuse it. Similarity
+          is a heuristic, not a probability.
+        </p>
+        <br /><a
+          href="https://github.com/rafayyqureshi/taptrace/blob/main/GUIDE.md"
+          style="color: #ffaabb"
+          >Read the sound classifier guide ↗︎</a
+        >
+      </details>
+    </main>
+    <footer>
+      <a href="https://github.com/rafayyqureshi">Rafay Qureshi ↗︎</a
+      ><span>Local processing · No API key</span
+      ><a href="https://github.com/rafayyqureshi/taptrace">Source code ↗︎</a>
+    </footer>
+    <script src="core.js"></script>
+    <script src="desk.js"></script>
+    <script src="tool.js"></script>
+  </body>
+</html>
