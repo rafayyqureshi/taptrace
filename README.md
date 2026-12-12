@@ -2,7 +2,7 @@
  
 **Search audio by tapping.** Tap a rhythm from memory. Find its closest matches inside a recording, even when the tempo changes.
 
-[Technical notes](GUIDE.md) · [Release notes](RELEASE.md)
+[Live demo](https://taptrace-rafay.netlify.app/) · [Technical notes](GUIDE.md) · [Release notes](RELEASE.md)
 
 ![TapTrace workspace](preview.webp)
 
